@@ -3,11 +3,12 @@ import "./pages-css/home.css";
 
 export default function Home({ shrink }) {
   return (
-    <div
+    <div className="home-container"
         style={{
             paddingLeft: shrink ? "100px" : "260px",
             transition: "padding-left 0.3s ease",
-            paddingTop: "46px"
+            paddingRight: "30px",
+            paddingTop: "70px"
         }}
     >
 
@@ -16,10 +17,17 @@ export default function Home({ shrink }) {
         {/* Left column */}
         <div className="left"
           style={{
-            width: "1220px"
+            width: 100
           }}
         >
           {/* Hero */}
+          <header className="header">
+          <span className="title">Home</span>
+          <input
+            className="search-bar"
+            placeholder="Search topics, lessons, or teachers..."
+          />
+          </header>
           <div className="hero">
             <div className="text">
               <h2>Hello Grace!</h2>

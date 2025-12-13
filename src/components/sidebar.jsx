@@ -6,7 +6,7 @@ import { Menu } from "lucide-react";
 import { FaHome, FaCompass, FaChartLine, FaBrain, FaTree, FaTrophy, FaRobot, FaBeer, FaClipboardList } from "react-icons/fa";
 
 const navItems = [
-  { label: "Home", icon: <FaHome style={{ color: "", fontSize: "24px",}} />, path: "/dashboard" },
+  { label: "Home", icon: <FaHome style={{ color: "", fontSize: "24px",}} />, path: "/home" },
   { label: "Explore", icon: <FaCompass style={{ color: "", fontSize: "24px",}}/>, path: "/explore" },
   { label: "Performance", icon: <FaChartLine style={{ color: "", fontSize: "24px",}}/>, path: "/performance" },
   { label: "Skill Gap", icon: <FaBrain style={{ color: "", fontSize: "24px",}}/>, path: "/skill-gap" },

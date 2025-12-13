@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Brain, TrendingUp, Target, Activity } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { BiBorderOuter, BiBorderRadius } from "react-icons/bi";
 
 export default function PerformancePrediction({ shrink }) {
   const weeklyData = [
@@ -54,20 +55,24 @@ export default function PerformancePrediction({ shrink }) {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 p-8 text-gray-800"
     style={{paddingLeft: shrink ? "100px" : "260px",
-      marginTop: "234px"
+      transition: "padding-left 0.3s ease",
+      marginTop: "40px",
+      
     }}>
+      <header className="header">
+          <span className="title"> <Brain className="text-indigo-500" />Performance Prediction</span>
+          <div className="subtitle">
+            Monitor your performance through ai visualization!!
+          </div>
+          </header>
       <motion.div
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
         className="flex items-center justify-between mb-8"
       >
-        <h1 className="text-3xl font-bold flex items-center gap-2">
-          <Brain className="text-indigo-500" /> Performance Prediction
-        </h1>
-        <Button className="bg-indigo-500 hover:bg-indigo-600 text-white">
-          Export Report
-        </Button>
+        
+        
       </motion.div>
 
       {/* Overview Stats */}
@@ -181,7 +186,10 @@ export default function PerformancePrediction({ shrink }) {
               <Button className="bg-indigo-500 hover:bg-indigo-600 text-white">
                 View Deep Analysis
               </Button>
-              <Button variant="outline">Compare with Peers</Button>
+              <Button className="bg-indigo-500 hover:bg-indigo-600 text-white">
+                Export Report
+              </Button>
+              <Button variant="outline">Compare with Peers</Button>         
             </div>
           </CardContent>
         </Card>

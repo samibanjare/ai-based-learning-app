@@ -20,10 +20,18 @@
       -moz-osx-font-smoothing:grayscale;
       padding:28px;
     }
-
+    .home-container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      box-sizing: border-box;
+      width: 100%;
+      overflow-x: hidden;
+      background: #f7f8fa;
+    }
     /* Page layout */
     .page {
-      max-width:1220px;
+      width: 100%;
       margin:0 auto;
       display:grid;
       grid-template-columns: 1fr 360px;
